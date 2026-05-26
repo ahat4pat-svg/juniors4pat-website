@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#050505"/>
+  <circle cx="256" cy="256" r="188" fill="none" stroke="#f7b733" stroke-width="8"/>
+  <text x="256" y="292" text-anchor="middle" font-family="Georgia, serif" font-size="108" font-weight="700" fill="#f7b733">J4P</text>
+  <path d="M190 160h132v30H190z" fill="#111" stroke="#f7b733" stroke-width="6"/>
+  <path d="M216 92h80c10 0 18 8 18 18v50H198v-50c0-10 8-18 18-18z" fill="#111" stroke="#f7b733" stroke-width="6"/>
+</svg>
